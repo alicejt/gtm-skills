@@ -15,15 +15,24 @@ Create X posts that serve a real goal without turning the account into a
 content template. Use the user's actual voice, proof, interests, and boundaries
 as the source of the strategy.
 
-## Required shared voice profile
+## Required voice authority
 
-Always load `/personal-voice` and its approved `personal-voice-profile.md`
-before drafting. That profile is the authority on the user's voice, vocabulary,
-cadence, boundaries, and anti-slop preferences.
+**Alice Bull exception.** For Alice's work, always load `alice-tov` and its
+surface-specific X reference before drafting. `alice-tov` is Alice's approved
+voice authority. Do not require `personal-voice`, a
+`personal-voice-profile.md`, or a separate voice interview.
 
-If `/personal-voice` is not installed, stop and ask the user to install it. If
-the approved voice profile does not exist, invoke `/personal-voice` first; do
-not infer a general voice or run a duplicate voice interview here.
+If `alice-tov` is unavailable for an Alice request, stop and say that her
+approved voice authority is missing. Do not substitute a generic voice profile.
+
+For everyone else, load `personal-voice` and its approved
+`personal-voice-profile.md` before drafting. That profile is the authority on
+the user's voice, vocabulary, cadence, boundaries, and anti-slop preferences.
+
+For a non-Alice request, if `personal-voice` is not installed, stop and ask the
+user to install it. If the approved voice profile does not exist, invoke
+`personal-voice` first; do not infer a general voice or run a duplicate voice
+interview here.
 
 ## Reference map
 
@@ -38,20 +47,22 @@ Look for `tweet-growth-profile.md` in the working directory or a user-specified
 private location. Never save it inside this public skill folder or another
 repository that may be shared.
 
-If the profile exists, read it after the Personal Voice profile. Update it when
+If the profile exists, read it after the relevant voice source. Update it when
 the user says their account, offer, audience, or preferences have changed. This
 profile owns X strategy, goals, distribution choices, and platform-specific
-format preferences; the Personal Voice profile always wins on voice.
+format preferences; the voice source always wins on voice.
 
-If no profile exists, do not draft yet. Explain that the first run creates a
-private X growth profile, then conduct the interview below. Accept short answers
-and skips. Save the approved result with `references/profile-template.md`; if a
-file cannot be written, return a copyable profile and use it for this session.
+If no profile exists, create one before drafting, except for Alice Bull. For an
+Alice request, `alice-tov` supplies the voice and a clearly scoped brief is
+enough for a one-off post. Do not delay the draft for an X-growth interview;
+ask one focused question only when a missing answer would materially change it.
+Offer to create a private growth profile later when she asks for recurring X
+planning, review, or measurement.
 
 ## Conduct the profile interview
 
 Ask the questions conversationally in one message, rather than one at a time.
-Use the shared Personal Voice profile for voice. Do not infer a business or a
+Use the relevant voice authority for voice. Do not infer a business or a
 desired audience from a job title or a polished bio alone.
 
 Ask for:
@@ -67,7 +78,7 @@ Ask for:
    can credibly say that is useful, interesting, or funny to them.
 5. Two to five X posts or rough notes that show what works strategically for the
    account, including a post they like and one they dislike. Do not use these to
-   override the shared voice profile.
+   override the relevant voice authority.
 6. Their durable content territory: work, products, interests, communities,
    obsessions, personal texture, and topics they do not want to be known for.
 7. Available proof: product artefacts, customer evidence, numbers, stories,

@@ -13,6 +13,74 @@ Do not treat an external link as categorically forbidden. Compare direct-link
 and first-reply placement against this account's own results when it can be
 measured. Topic, creative, audience, and commercial objective all matter.
 
+## Evidence levels for platform advice
+
+Label the basis of a platform claim before using it:
+
+1. **Current official rule:** eligibility, product behavior, or policy stated by
+   X.
+2. **Account observation:** a repeated result in this account's analytics with a
+   comparable baseline.
+3. **Practitioner hypothesis:** a reported tactic or mechanism worth testing.
+4. **Speculation:** an explanation or fixed weight that cannot be observed or
+   substantiated.
+
+Never turn one strong post into an algorithm rule. When the user supplies a
+practitioner claim, preserve the attribution and date, check current official X
+material where the topic is volatile, then turn the claim into the smallest
+account-specific experiment that could inform a decision.
+
+## Monetization is a changing, separate contract
+
+Check current official terms before advising on payouts or eligibility. On 27
+August 2026, X's official material said Revenue Sharing was closing and Original
+Content Rewards would begin rolling out on 8 September 2026. X described the new
+program as paying on qualified, unique Home Timeline impressions from Premium
+users. It excluded reply impressions from that program's 500,000-impression
+eligibility threshold.
+
+The separate Creator Subscriptions criteria listed five million organic
+impressions in the previous three months. Do not blend that threshold with
+Original Content Rewards. Do not claim that bookmarks, replies, or a general
+verified-engagement total determine payouts unless current official terms say
+so.
+
+Primary references:
+
+- [X Original Content Rewards](https://help.x.com/en/using-x/original-content-rewards)
+- [X Creator Monetization Standards](https://help.x.com/en/rules-and-policies/content-monetization-standards)
+- [X Articles](https://help.x.com/en/using-x/articles)
+
+## Practitioner hypotheses supplied by Alice, 27 August 2026
+
+Alice supplied observations about link reach, first-hour replies, delayed
+self-reposting, long-form Articles, later quote-post distribution, active
+followers, and monetization. Use them as an experiment queue with these
+boundaries:
+
+- Test relevant links in the post against matched posts without one. Measure
+  qualified clicks and commercial outcomes as well as impressions. Never claim
+  a universal link penalty or exemption.
+- Reply to useful early comments when the user has capacity because it deepens
+  the conversation. Compare early-response and normal-response posts before
+  inferring a reach effect.
+- Test later redistribution windows across several comparable posts. Do not
+  state that six to eight hours is universally best or that an immediate
+  self-repost always reduces reach.
+- Reintroduce a strong Article with a new, specific quote-post angle when it is
+  relevant. X's own Articles guidance recommends replying to early readers and
+  resharing relevant older Articles, but it does not promise a fixed boost.
+- Use long-form writing when the idea earns the depth. Require original
+  judgment, lived detail, and the user's approved voice. Do not use AI-detector
+  scores as evidence of a ranking input or profile penalty.
+- Treat active and qualified followers as audience-quality signals, not proof
+  that an account is real or botted.
+- Keep the claimed 70/30 follower split and staged distribution through a
+  liker's connections as unverified explanatory models. Do not repeat them as
+  facts.
+- Exclude coordinated mutual boosting. Genuine peer conversation is useful;
+  engagement rings and arranged reciprocity are not.
+
 ## Practical growth review
 
 For a commercial post, trace the most relevant path:
